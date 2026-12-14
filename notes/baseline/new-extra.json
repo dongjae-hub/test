@@ -1,0 +1,65 @@
+{
+ "tags": [
+  "/blog/tags/baking",
+  "/blog/tags/dessert",
+  "/blog/tags/fermentation",
+  "/blog/tags/fire",
+  "/blog/tags/grain",
+  "/blog/tags/sandwich",
+  "/blog/tags/soda",
+  "/blog/tags/yeast"
+ ],
+ "tag_posts": {
+  "/blog/tags/baking": [
+   "/blog/sliced-bread/"
+  ],
+  "/blog/tags/dessert": [
+   "/blog/desserts-benefits/"
+  ],
+  "/blog/tags/fermentation": [
+   "/blog/wild-yeast/",
+   "/blog/icelandic-baking/"
+  ],
+  "/blog/tags/fire": [
+   "/blog/bread-circuses/"
+  ],
+  "/blog/tags/grain": [
+   "/blog/icelandic-baking/",
+   "/blog/joy-baking-soda/"
+  ],
+  "/blog/tags/sandwich": [
+   "/blog/sliced-bread/"
+  ],
+  "/blog/tags/soda": [
+   "/blog/joy-baking-soda/"
+  ],
+  "/blog/tags/yeast": [
+   "/blog/wild-yeast/",
+   "/blog/bread-circuses/",
+   "/blog/joy-baking-soda/"
+  ]
+ },
+ "blog_all": [
+  "/blog/icelandic-baking/",
+  "/blog/desserts-benefits/",
+  "/blog/bread-circuses/",
+  "/blog/joy-baking-soda/",
+  "/blog/sliced-bread/",
+  "/blog/wild-yeast/"
+ ],
+ "contact_link": [
+  "/contact-us/"
+ ],
+ "has_form": true,
+ "fields": [
+  "csrfmiddlewaretoken",
+  "subject",
+  "your_name",
+  "your_email",
+  "purpose",
+  "body"
+ ],
+ "post_status": 200,
+ "post_url": "/contact-us/",
+ "thanks": " Wagtail demo bakery Contact Us The Wagtail Bakery Toggle navigation Breads Locations Blog Gallery Contact Us About Home Contact Us Contact Us We'd love to hear from you! Drop us a line to let us know what you liked or didn't like about your recent store visit, or if you have comments or questions about this site. This form is for demo purposes only - email goes nowhere. Developers: Edit the \"To Address\" field in the Form object in the Wagtail admin, and see the Email notes in the project readme to make your instance send live email. Subject * Your Name * Your Email * Purpose * Comment Questio"
+}

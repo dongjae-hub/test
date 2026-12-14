@@ -1,0 +1,12 @@
+{
+ "폼 status": 200,
+ "폼 입력 칸 이름": [
+  "Subject",
+  "Your Name",
+  "Your Email",
+  "Purpose",
+  "Body"
+ ],
+ "보낸 뒤 status": 200,
+ "보낸 뒤 본문 글": "Contact Us Thanks! We've received your message and will get back to you shortly."
+}

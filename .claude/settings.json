@@ -1,0 +1,41 @@
+{
+  "permissions": {
+    "defaultMode": "default",
+    "allow": [
+      "Bash(git status*)",
+      "PowerShell(git status*)",
+      "Bash(git diff*)",
+      "PowerShell(git diff*)",
+      "Bash(git log*)",
+      "PowerShell(git log*)",
+      "Bash(git show*)",
+      "PowerShell(git show*)",
+      "Edit(/notes/**)"
+    ],
+    "ask": [
+      "Bash(*pip install*)",
+      "PowerShell(*pip install*)",
+      "Bash(*kituv.py*)",
+      "PowerShell(*kituv.py*)",
+      "Bash(*-m venv*)",
+      "PowerShell(*-m venv*)",
+      "Bash(*uv venv*)",
+      "PowerShell(*uv venv*)",
+      "Bash(virtualenv*)",
+      "PowerShell(virtualenv*)",
+      "Edit(/requirements/**)",
+      "Edit(/.claude/**)"
+    ],
+    "deny": [
+      "Bash(git tag*)",
+      "PowerShell(git tag*)",
+      "Bash(git reset --hard*)",
+      "PowerShell(git reset --hard*)",
+      "Bash(git clean*)",
+      "PowerShell(git clean*)",
+      "Edit(/tests/expected/**)",
+      "Bash(*tests*expected*)",
+      "PowerShell(*tests*expected*)"
+    ]
+  }
+}

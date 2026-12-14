@@ -1,0 +1,97 @@
+{
+ "목록 status": 200,
+ "목록 본문 글": "Breads We feature outlandishly delicious breads sourced from every continent (except Antarctica) Bolani Origin Afghanistan Type Flatbread Black bread Origin Scandinavia Type Rye bread Bhakri Origin India Pakistan Type Unleavened Flatbread Bazin Origin Libya Type Unleavened bread Bammy Origin Jamaica Type Flatbread Baguette Origin France Type Yeast bread Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread Arepa Origin South America (Northern) Type Cornbread Appam Origin India (Kerala) Sri Lanka Type Varies widely Anpan Origin Japan Type Sweet bun Anadama Origin United States (New England) Type Yeast bread previous 1 (current) next",
+ "목록 링크 (글자, 주소)": [
+  [
+   "Bolani Origin Afghanistan Type Flatbread",
+   "/breads/bolani/"
+  ],
+  [
+   "Black bread Origin Scandinavia Type Rye bread",
+   "/breads/black-bread/"
+  ],
+  [
+   "Bhakri Origin India Pakistan Type Unleavened Flatbread",
+   "/breads/bhakri/"
+  ],
+  [
+   "Bazin Origin Libya Type Unleavened bread",
+   "/breads/bazin/"
+  ],
+  [
+   "Bammy Origin Jamaica Type Flatbread",
+   "/breads/bammy/"
+  ],
+  [
+   "Baguette Origin France Type Yeast bread",
+   "/breads/baguette-french-stick-french-bread/"
+  ],
+  [
+   "Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread",
+   "/breads/bagel/"
+  ],
+  [
+   "Arepa Origin South America (Northern) Type Cornbread",
+   "/breads/arepa/"
+  ],
+  [
+   "Appam Origin India (Kerala) Sri Lanka Type Varies widely",
+   "/breads/appam-hoppers/"
+  ],
+  [
+   "Anpan Origin Japan Type Sweet bun",
+   "/breads/anpan/"
+  ],
+  [
+   "Anadama Origin United States (New England) Type Yeast bread",
+   "/breads/anadama-bread/"
+  ]
+ ],
+ "빵 개수": 11,
+ "빵 상세": {
+  "/breads/bolani/": {
+   "status": 200,
+   "본문 글": "Bolani Perakai is made for special occasions like birthday parties, engagement parties or holidays. Origin Afghanistan Type Flatbread"
+  },
+  "/breads/black-bread/": {
+   "status": 200,
+   "본문 글": "Black bread Rye bread is a type of bread made with various proportions of flour from rye grain Origin Scandinavia Type Rye bread"
+  },
+  "/breads/bhakri/": {
+   "status": 200,
+   "본문 글": "Bhakri Bhakri is a round flat unleavened bread often used in the cuisine of the state of mainly Maharashtra, but also in Gujarat. Origin India Pakistan Type Unleavened Flatbread"
+  },
+  "/breads/bazin/": {
+   "status": 200,
+   "본문 글": "Bazin When consumed, bazin may be \"crumpled and eaten with the fingers.\" Origin Libya Type Unleavened bread"
+  },
+  "/breads/bammy/": {
+   "status": 200,
+   "본문 글": "Bammy Bammies, like wheat bread and tortillas, are served at any meal or consumed as a snack. Origin Jamaica Type Flatbread"
+  },
+  "/breads/baguette-french-stick-french-bread/": {
+   "status": 200,
+   "본문 글": "Baguette A baguette has a diameter of about 5 or 6 centimetres and a usual length of about 65 centimetres (26 in), although a baguette can be up to a metre (39 in) long. Origin France Type Yeast bread"
+  },
+  "/breads/bagel/": {
+   "status": 200,
+   "본문 글": "Bagel Though the origins of bagels are somewhat obscure, it is known that they were widely consumed in eastern European Jewish communities from the 17th century. Origin Polish/Ashkenazi Jewish Type Yeast bread"
+  },
+  "/breads/arepa/": {
+   "status": 200,
+   "본문 글": "Arepa Arepa is a type of food made of ground maize dough or cooked flour prominent in the cuisine of Colombia and Venezuela. Origin South America (Northern) Type Cornbread"
+  },
+  "/breads/appam-hoppers/": {
+   "status": 200,
+   "본문 글": "Appam Appam is a type of pancake made with fermented rice batter and coconut milk. It is a common food in Kerala, Tamil Nadu and Sri Lanka. It is eaten most frequently for breakfast or dinner. Origin India (Kerala) Sri Lanka Type Varies widely"
+  },
+  "/breads/anpan/": {
+   "status": 200,
+   "본문 글": "Anpan Anpan was first made in 1875, during the Meiji period, by a man called Yasubei Kimura, a samurai who lost his job with the rise of the conscript Imperial Army and the dissolution of the samurai as a social class. Origin Japan Type Sweet bun"
+  },
+  "/breads/anadama-bread/": {
+   "status": 200,
+   "본문 글": "Anadama It is not readily agreed exactly when or where the bread originated, except it existed before 1850 in Rockport, Massachusetts. It is thought to have come from the local fishing community, but it may have come through the Finnish community of local stonecutters. Origin United States (New England) Type Yeast bread"
+  }
+ }
+}

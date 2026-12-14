@@ -1,0 +1,52 @@
+C:\Users\dj\Documents\AI_pipe\lab\modernize\bakerydemo\.venv-legacy\lib\site-packages\dotenv.py:56: UserWarning: Not reading C:\Users\dj\Documents\AI_pipe\lab\modernize\bakerydemo\.env - it doesn't exist.
+  warnings.warn("Not reading {0} - it doesn't exist.".format(dotenv))
+C:\Users\dj\Documents\AI_pipe\lab\modernize\bakerydemo\.venv-legacy\lib\site-packages\wagtailfontawesome\wagtail_hooks.py:2: UserWarning: pkg_resources is deprecated as an API. See https://setuptools.pypa.io/en/latest/pkg_resources.html. The pkg_resources package is slated for removal as early as 2025-11-30. Refrain from using this package or pin to Setuptools<81.
+  from pkg_resources import parse_version
+C:\Users\dj\Documents\AI_pipe\lab\modernize\bakerydemo\.venv-legacy\lib\site-packages\dotenv.py:56: UserWarning: Not reading C:\Users\dj\Documents\AI_pipe\lab\modernize\bakerydemo\.env - it doesn't exist.
+  warnings.warn("Not reading {0} - it doesn't exist.".format(dotenv))
+Bad Request: /api/v2/pages/
+Bad Request: /api/v2/pages/
+[14/Dec/2026 16:41:12] "GET /api/v2/pages/?limit=100 HTTP/1.1" 400 51
+[14/Dec/2026 16:41:12,784] - Broken pipe from ('127.0.0.1', 1439)
+
+[14/Dec/2026 16:41:23] "GET /api/v2/pages/?limit=20&offset=0&order=id HTTP/1.1" 200 8789
+[14/Dec/2026 16:41:23] "GET /api/v2/pages/?limit=20&offset=20&order=id HTTP/1.1" 200 4520
+[14/Dec/2026 16:41:23] "GET /api/v2/images/?limit=20 HTTP/1.1" 200 6805
+[14/Dec/2026 16:41:23] "GET /api/v2/documents/?limit=20 HTTP/1.1" 200 65
+[14/Dec/2026 16:41:24] "GET /breads/ HTTP/1.1" 200 17683
+[14/Dec/2026 16:41:24] "GET /breads/anadama-bread/ HTTP/1.1" 200 8943
+[14/Dec/2026 16:41:24] "GET /breads/anpan/ HTTP/1.1" 200 8902
+[14/Dec/2026 16:41:25] "GET /breads/appam-hoppers/ HTTP/1.1" 200 8903
+[14/Dec/2026 16:41:25] "GET /breads/arepa/ HTTP/1.1" 200 8766
+[14/Dec/2026 16:41:25] "GET /breads/bagel/ HTTP/1.1" 200 8791
+[14/Dec/2026 16:41:25] "GET /breads/baguette-french-stick-french-bread/ HTTP/1.1" 200 8857
+[14/Dec/2026 16:41:25] "GET /breads/bammy/ HTTP/1.1" 200 8713
+[14/Dec/2026 16:41:25] "GET /breads/bazin/ HTTP/1.1" 200 8699
+[14/Dec/2026 16:41:25] "GET /breads/bhakri/ HTTP/1.1" 200 8770
+[14/Dec/2026 16:41:25] "GET /breads/black-bread/ HTTP/1.1" 200 8772
+[14/Dec/2026 16:41:26] "GET /breads/bolani/ HTTP/1.1" 200 8767
+[14/Dec/2026 16:41:26] "GET / HTTP/1.1" 200 18762
+[14/Dec/2026 16:41:27] "GET /blog/ HTTP/1.1" 200 14797
+[14/Dec/2026 16:41:27] "GET /blog/wild-yeast/ HTTP/1.1" 200 11486
+[14/Dec/2026 16:41:28] "GET /locations/ HTTP/1.1" 200 10923
+[14/Dec/2026 16:41:28] "GET /locations/new-york/ HTTP/1.1" 200 15208
+[14/Dec/2026 16:41:28] "GET /locations/reykjavik/ HTTP/1.1" 200 14820
+[14/Dec/2026 16:41:28] "GET /locations/london/ HTTP/1.1" 200 14906
+[14/Dec/2026 16:41:28] "GET /locations/wellington/ HTTP/1.1" 200 15205
+[14/Dec/2026 16:41:28] "GET /blog/bread-circuses/ HTTP/1.1" 200 10428
+[14/Dec/2026 16:41:29] "GET /contact-us/ HTTP/1.1" 200 10183
+[14/Dec/2026 16:41:29] "GET /gallery/ HTTP/1.1" 200 10008
+[14/Dec/2026 16:41:30] "GET /blog/icelandic-baking/ HTTP/1.1" 200 12484
+[14/Dec/2026 16:41:30] "GET /blog/joy-baking-soda/ HTTP/1.1" 200 11041
+[14/Dec/2026 16:41:30] "GET /blog/sliced-bread/ HTTP/1.1" 200 11557
+[14/Dec/2026 16:41:30] "GET /about/ HTTP/1.1" 200 8828
+[14/Dec/2026 16:41:31] "GET /blog/desserts-benefits/ HTTP/1.1" 200 10645
+[14/Dec/2026 16:41:31] "GET /locations/hofn/ HTTP/1.1" 200 14789
+[14/Dec/2026 16:41:31] "GET /locations/akranes/ HTTP/1.1" 200 14789
+[14/Dec/2026 16:41:31] "GET /blog/ HTTP/1.1" 200 14797
+[14/Dec/2026 16:41:31] "GET /search/?query=bread HTTP/1.1" 200 6608
+[14/Dec/2026 16:41:31] "GET /search/?query=blog HTTP/1.1" 200 6608
+[14/Dec/2026 16:41:31] "GET /search/?query=location HTTP/1.1" 200 6608
+[14/Dec/2026 16:41:31] "GET /search/?query=wheat HTTP/1.1" 200 6608
+[14/Dec/2026 16:41:31] "GET /search/?query=london HTTP/1.1" 200 6608
+[14/Dec/2026 16:41:31] "GET /search/?query=cake HTTP/1.1" 200 6608

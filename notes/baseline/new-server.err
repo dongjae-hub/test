@@ -1,0 +1,79 @@
+C:\Users\dj\Documents\AI_pipe\lab\modernize\bakerydemo\manage.py:9: UserWarning: Not reading C:\Users\dj\Documents\AI_pipe\lab\modernize\bakerydemo\.env - it doesn't exist.
+  dotenv.read_dotenv()
+System check identified some issues:
+
+WARNINGS:
+?: (wagtailadmin.W003) The WAGTAILADMIN_BASE_URL setting is not defined
+	HINT: This should be the base URL used to access the Wagtail admin site. Without this, admin URLs outside of the admin (e.g. notification emails and the user bar) will not display correctly.
+
+System check identified 1 issue (0 silenced).
+C:\Users\dj\Documents\AI_pipe\lab\modernize\bakerydemo\bakerydemo\wsgi.py:16: UserWarning: Not reading C:\Users\dj\Documents\AI_pipe\lab\modernize\bakerydemo\.env - it doesn't exist.
+  dotenv.read_dotenv(os.path.join(os.path.dirname(os.path.dirname(__file__)), '.env'))
+[14/Dec/2026 16:46:40] "GET /api/v2/pages/?limit=20&offset=0&order=id HTTP/1.1" 200 8789
+[14/Dec/2026 16:46:40] "GET /api/v2/pages/?limit=20&offset=20&order=id HTTP/1.1" 200 4520
+[14/Dec/2026 16:46:40] "GET /api/v2/images/?limit=20 HTTP/1.1" 200 6805
+[14/Dec/2026 16:46:40] "GET /api/v2/documents/?limit=20 HTTP/1.1" 200 65
+[14/Dec/2026 16:46:40] "GET /breads/ HTTP/1.1" 200 17683
+[14/Dec/2026 16:46:40] "GET /breads/anadama-bread/ HTTP/1.1" 200 8943
+[14/Dec/2026 16:46:40] "GET /breads/anpan/ HTTP/1.1" 200 8902
+[14/Dec/2026 16:46:40] "GET /breads/appam-hoppers/ HTTP/1.1" 200 8903
+[14/Dec/2026 16:46:40] "GET /breads/arepa/ HTTP/1.1" 200 8766
+[14/Dec/2026 16:46:40] "GET /breads/bagel/ HTTP/1.1" 200 8791
+[14/Dec/2026 16:46:40] "GET /breads/baguette-french-stick-french-bread/ HTTP/1.1" 200 8857
+[14/Dec/2026 16:46:40] "GET /breads/bammy/ HTTP/1.1" 200 8713
+[14/Dec/2026 16:46:41] "GET /breads/bazin/ HTTP/1.1" 200 8699
+[14/Dec/2026 16:46:41] "GET /breads/bhakri/ HTTP/1.1" 200 8770
+[14/Dec/2026 16:46:41] "GET /breads/black-bread/ HTTP/1.1" 200 8772
+[14/Dec/2026 16:46:41] "GET /breads/bolani/ HTTP/1.1" 200 8767
+[14/Dec/2026 16:46:41] "GET / HTTP/1.1" 200 18786
+[14/Dec/2026 16:46:41] "GET /blog/ HTTP/1.1" 200 14797
+[14/Dec/2026 16:46:41] "GET /blog/wild-yeast/ HTTP/1.1" 200 11530
+[14/Dec/2026 16:46:41] "GET /locations/ HTTP/1.1" 200 10923
+[14/Dec/2026 16:46:41] "GET /locations/new-york/ HTTP/1.1" 200 15278
+[14/Dec/2026 16:46:42] "GET /locations/reykjavik/ HTTP/1.1" 200 14844
+[14/Dec/2026 16:46:42] "GET /locations/london/ HTTP/1.1" 200 14976
+[14/Dec/2026 16:46:42] "GET /locations/wellington/ HTTP/1.1" 200 15275
+[14/Dec/2026 16:46:42] "GET /blog/bread-circuses/ HTTP/1.1" 200 10516
+[14/Dec/2026 16:46:42] "GET /contact-us/ HTTP/1.1" 200 10259
+[14/Dec/2026 16:46:42] "GET /gallery/ HTTP/1.1" 200 10008
+[14/Dec/2026 16:46:42] "GET /blog/icelandic-baking/ HTTP/1.1" 200 12596
+[14/Dec/2026 16:46:42] "GET /blog/joy-baking-soda/ HTTP/1.1" 200 11129
+[14/Dec/2026 16:46:42] "GET /blog/sliced-bread/ HTTP/1.1" 200 11645
+[14/Dec/2026 16:46:42] "GET /about/ HTTP/1.1" 200 8852
+[14/Dec/2026 16:46:42] "GET /blog/desserts-benefits/ HTTP/1.1" 200 10713
+[14/Dec/2026 16:46:42] "GET /locations/hofn/ HTTP/1.1" 200 14813
+[14/Dec/2026 16:46:42] "GET /locations/akranes/ HTTP/1.1" 200 14813
+[14/Dec/2026 16:46:43] "GET /blog/ HTTP/1.1" 200 14797
+[14/Dec/2026 16:46:43] "GET /search/?q=bread HTTP/1.1" 200 8600
+[14/Dec/2026 16:46:43] "GET /search/?q=blog HTTP/1.1" 200 6591
+[14/Dec/2026 16:46:43] "GET /search/?q=location HTTP/1.1" 200 6591
+[14/Dec/2026 16:46:43] "GET /search/?q=wheat HTTP/1.1" 200 7466
+[14/Dec/2026 16:46:43] "GET /search/?q=london HTTP/1.1" 200 6591
+[14/Dec/2026 16:46:44] "GET /search/?q=cake HTTP/1.1" 200 9647
+[14/Dec/2026 16:46:56] "GET /blog/ HTTP/1.1" 200 14797
+[14/Dec/2026 16:48:27] "GET /blog/ HTTP/1.1" 200 14797
+[14/Dec/2026 16:48:27] "GET /blog/tags/baking HTTP/1.1" 301 0
+[14/Dec/2026 16:48:27] "GET /blog/tags/baking/ HTTP/1.1" 200 8106
+[14/Dec/2026 16:48:27] "GET /blog/tags/dessert HTTP/1.1" 301 0
+[14/Dec/2026 16:48:27] "GET /blog/tags/dessert/ HTTP/1.1" 200 7987
+[14/Dec/2026 16:48:27] "GET /blog/tags/fermentation HTTP/1.1" 301 0
+[14/Dec/2026 16:48:27] "GET /blog/tags/fermentation/ HTTP/1.1" 200 9158
+[14/Dec/2026 16:48:27] "GET /blog/tags/fire HTTP/1.1" 301 0
+[14/Dec/2026 16:48:27] "GET /blog/tags/fire/ HTTP/1.1" 200 7985
+[14/Dec/2026 16:48:27] "GET /blog/tags/grain HTTP/1.1" 301 0
+[14/Dec/2026 16:48:27] "GET /blog/tags/grain/ HTTP/1.1" 200 9253
+[14/Dec/2026 16:48:27] "GET /blog/tags/sandwich HTTP/1.1" 301 0
+[14/Dec/2026 16:48:27] "GET /blog/tags/sandwich/ HTTP/1.1" 200 8108
+[14/Dec/2026 16:48:27] "GET /blog/tags/soda HTTP/1.1" 301 0
+[14/Dec/2026 16:48:27] "GET /blog/tags/soda/ HTTP/1.1" 200 8093
+[14/Dec/2026 16:48:27] "GET /blog/tags/yeast HTTP/1.1" 301 0
+[14/Dec/2026 16:48:27] "GET /blog/tags/yeast/ HTTP/1.1" 200 10288
+[14/Dec/2026 16:48:27] "GET / HTTP/1.1" 200 18786
+[14/Dec/2026 16:48:27] "GET /contact-us/ HTTP/1.1" 200 10259
+[14/Dec/2026 16:48:28] "POST /contact-us/ HTTP/1.1" 200 10347
+[14/Dec/2026 16:48:49] "GET /contact-us/ HTTP/1.1" 200 10259
+[14/Dec/2026 16:48:49] "POST /contact-us/ HTTP/1.1" 200 7207
+[14/Dec/2026 16:49:30] "GET / HTTP/1.1" 200 18786
+[14/Dec/2026 16:49:31] "GET /api/v2/pages/?limit=1 HTTP/1.1" 200 503
+[14/Dec/2026 16:53:37] "GET / HTTP/1.1" 200 18786
+[14/Dec/2026 16:53:37,073] - Broken pipe from ('127.0.0.1', 1693)

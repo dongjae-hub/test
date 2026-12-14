@@ -1,0 +1,95 @@
+{
+ "blog": {
+  "status": 200,
+  "본문 글": "Search results No results found",
+  "결과 링크 (글자, 주소)": []
+ },
+ "bread": {
+  "status": 200,
+  "본문 글": "Search results You searched for “bread” Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread",
+  "결과 링크 (글자, 주소)": [
+   [
+    "Black bread",
+    "/breads/black-bread/"
+   ],
+   [
+    "Bread and Circuses",
+    "/blog/bread-circuses/"
+   ],
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/"
+   ],
+   [
+    "The Joy of (Baking) Soda",
+    "/blog/joy-baking-soda/"
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/"
+   ]
+  ]
+ },
+ "cake": {
+  "status": 200,
+  "본문 글": "Search results You searched for “cake” Location: Hof Location: Reykjavik Location: Vik Location: Selfoss Location: Höfn Location: Akranes Blog post: The Greatest Thing Since Sliced Bread Blog post: Desserts with Benefits",
+  "결과 링크 (글자, 주소)": [
+   [
+    "Hof",
+    "/locations/new-york/"
+   ],
+   [
+    "Reykjavik",
+    "/locations/reykjavik/"
+   ],
+   [
+    "Vik",
+    "/locations/london/"
+   ],
+   [
+    "Selfoss",
+    "/locations/wellington/"
+   ],
+   [
+    "Höfn",
+    "/locations/hofn/"
+   ],
+   [
+    "Akranes",
+    "/locations/akranes/"
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/"
+   ],
+   [
+    "Desserts with Benefits",
+    "/blog/desserts-benefits/"
+   ]
+  ]
+ },
+ "location": {
+  "status": 200,
+  "본문 글": "Search results No results found",
+  "결과 링크 (글자, 주소)": []
+ },
+ "wheat": {
+  "status": 200,
+  "본문 글": "Search results You searched for “wheat” Blog post: The Great Icelandic Baking Show Blog post: The Greatest Thing Since Sliced Bread",
+  "결과 링크 (글자, 주소)": [
+   [
+    "The Great Icelandic Baking Show",
+    "/blog/icelandic-baking/"
+   ],
+   [
+    "The Greatest Thing Since Sliced Bread",
+    "/blog/sliced-bread/"
+   ]
+  ]
+ },
+ "london": {
+  "status": 200,
+  "본문 글": "Search results No results found",
+  "결과 링크 (글자, 주소)": []
+ }
+}

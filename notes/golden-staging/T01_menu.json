@@ -1,0 +1,182 @@
+{
+ "home status": 200,
+ "home menu (글자, 주소)": [
+  [
+   "Breads",
+   "/breads/"
+  ],
+  [
+   "Locations",
+   "/locations/"
+  ],
+  [
+   "Blog",
+   "/blog/"
+  ],
+  [
+   "Gallery",
+   "/gallery/"
+  ],
+  [
+   "Contact Us",
+   "/contact-us/"
+  ],
+  [
+   "About",
+   "/about/"
+  ]
+ ],
+ "screen count": 30,
+ "screens": {
+  "/breads/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Breads",
+   "menu same as home": true
+  },
+  "/breads/anadama-bread/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Anadama",
+   "menu same as home": true
+  },
+  "/breads/anpan/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Anpan",
+   "menu same as home": true
+  },
+  "/breads/appam-hoppers/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Appam",
+   "menu same as home": true
+  },
+  "/breads/arepa/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Arepa",
+   "menu same as home": true
+  },
+  "/breads/bagel/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Bagel",
+   "menu same as home": true
+  },
+  "/breads/baguette-french-stick-french-bread/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Baguette",
+   "menu same as home": true
+  },
+  "/breads/bammy/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Bammy",
+   "menu same as home": true
+  },
+  "/breads/bazin/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Bazin",
+   "menu same as home": true
+  },
+  "/breads/bhakri/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Bhakri",
+   "menu same as home": true
+  },
+  "/breads/black-bread/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Black bread",
+   "menu same as home": true
+  },
+  "/breads/bolani/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Bolani",
+   "menu same as home": true
+  },
+  "/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Home",
+   "menu same as home": true
+  },
+  "/blog/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Wagtail Bakeries Blog",
+   "menu same as home": true
+  },
+  "/blog/wild-yeast/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Tracking Wild Yeast",
+   "menu same as home": true
+  },
+  "/locations/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Locations",
+   "menu same as home": true
+  },
+  "/locations/new-york/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Hof",
+   "menu same as home": true
+  },
+  "/locations/reykjavik/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Reykjavik",
+   "menu same as home": true
+  },
+  "/locations/london/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Vik",
+   "menu same as home": true
+  },
+  "/locations/wellington/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Selfoss",
+   "menu same as home": true
+  },
+  "/blog/bread-circuses/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Bread and Circuses",
+   "menu same as home": true
+  },
+  "/contact-us/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Contact Us",
+   "menu same as home": true
+  },
+  "/gallery/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Gallery",
+   "menu same as home": true
+  },
+  "/blog/icelandic-baking/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery The Great Icelandic Baking Show",
+   "menu same as home": true
+  },
+  "/blog/joy-baking-soda/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery The Joy of (Baking) Soda",
+   "menu same as home": true
+  },
+  "/blog/sliced-bread/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery The Greatest Thing Since Sliced Bread",
+   "menu same as home": true
+  },
+  "/about/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery About",
+   "menu same as home": true
+  },
+  "/blog/desserts-benefits/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Desserts with Benefits",
+   "menu same as home": true
+  },
+  "/locations/hofn/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Höfn",
+   "menu same as home": true
+  },
+  "/locations/akranes/": {
+   "status": 200,
+   "tab title": "Wagtail demo bakery Akranes",
+   "menu same as home": true
+  }
+ }
+}
